@@ -50,6 +50,7 @@ Slay the Spire · Darkest Dungeon · Stoneshard · Warhammer · Subnautica · Th
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/Portfolio-432ccc4ea3b881488e12cb50c055973b)
 [![Gmail](https://img.shields.io/badge/jaehwanpark4853@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaehwanpark4853@gmail.com)
 
 </div>
