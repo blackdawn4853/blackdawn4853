@@ -42,7 +42,7 @@
 
 ### 🎮 좋아하는 게임
 
-Slay the Spire · Darkest Dungeon · Stoneshard · Warhammer · Subnautica · The Forest · Overwatch · Kingdom Come: Deliverance · Red Dead Redemption 2
+Sekiro · Dark Souls · Crimson Desert · Slay the Spire · Darkest Dungeon · Stoneshard · Warhammer · Valheim · The Forest · Overwatch · Kingdom Come: Deliverance · Red Dead Redemption 2
 
 ---
 
